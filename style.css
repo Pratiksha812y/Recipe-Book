@@ -1,0 +1,369 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: url("image6.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    color: #2d2d2d;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #ff6f3c, #ff9f1c);
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.logo .highlight {
+    color: #2ec4b6;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    position: relative;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-size: 18px;
+}
+
+.nav-links a:hover {
+    background-color: white;
+    color: #ff6f3c;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 10%;
+    bottom: 4px;
+    width: 0%;
+    height: 2px;
+    background-color: #ff6f3c;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 80%;
+}
+
+.banner {
+    position: relative;
+    height: 720px;
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("Image1.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.banner-content {
+    max-width: 700px;
+    padding: 30px;
+}
+
+.banner-content h2 {
+    font-size: 48px;
+    color: #ffffff;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    text-shadow: 3px 3px 12px rgba(0,0,0,0.8);
+}
+
+.banner-content p {
+    font-size: 20px;
+    color: #f1f1f1;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.banner-btn {
+    display: inline-block;
+    padding: 14px 32px;
+    background: linear-gradient(135deg, #ff6f3c, #ff9f1c);
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.banner-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.features {
+    padding: 70px 60px;
+    background: #ffffff;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: #ff6f3c;
+}
+
+.features-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.feature-card {
+    background: linear-gradient(135deg, #ffedd5, #ffffff);
+    width: 320px;
+    height: 280px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.25);
+}
+
+.feature-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #2ec4b6;
+}
+
+.feature-card p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #2d2d2d;
+}
+
+.recipes {
+    padding: 70px 60px;
+    text-align: center;
+}
+
+.recipes h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #ff6f3c;
+}
+
+.recipe-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    max-width: 400px;
+    margin: auto;
+}
+
+.card {
+    display: block;
+    width: 100%;
+    padding: 15px 30px;
+    font-size: 22px;
+    text-align: left;
+    background: linear-gradient(135deg, #2ec4b6, #cbf3f0);
+    border-radius: 16px;
+    text-decoration: none;
+    color: #2d2d2d;
+    font-weight: bold;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    background: linear-gradient(135deg, #ff6f3c, #ff9f1c);
+    color: white;
+    transform: translateX(10px);
+}
+
+.about {
+    padding: 60px 0px;
+    background: linear-gradient(135deg, #fef9f3, #fff6ec);
+    display: flex;
+    justify-content: center;
+}
+
+.about-container {
+    max-width: 100%;
+    background: #ffffff;
+    padding: 40px 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.about-container h2 {
+    font-size: 36px;
+    color: #ff6f3c;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.about-container p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #2d2d2d;
+    margin-bottom: 5px;
+}
+
+.highlight-text {
+    color: #2ec4b6;
+    font-weight: bold;
+}
+
+.recipe-page {
+    max-width: 900px;
+    margin: 50px auto;
+    background: white;
+    padding: 40px 40px;
+    border-radius: 20px;
+}
+
+.recipe-page h1 {
+    text-align: center;
+    font-size: 48px;
+    color: #ff6f3c;
+    margin-bottom: 30px;
+}
+
+.recipe-page p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    color: #2d2d2d;
+}
+
+.recipe-page ol {
+    padding-left: 30px;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.recipe-page ol li {
+    margin-bottom: 12px;
+}
+.steps-title{
+    font-size:20px;
+    margin-bottom: 15px;
+}
+.back {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #ff6f3c;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.back:hover {
+    background: #2ec4b6;
+}
+
+.contact {
+    padding: 20px 60px;
+    background: linear-gradient(135deg, #fef9f3, #fff6ec);
+    display: flex;
+    justify-content: center;
+}
+
+.contact-container {
+    max-width: 900px;
+    background: #ffffff;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.contact-container h2 {
+    font-size: 36px;
+    color: #ff6f3c;
+    margin-bottom: 15px;
+}
+
+.contact-container p {
+    font-size: 18px;
+    color: #2d2d2d;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.contact-card {
+    background: linear-gradient(135deg, #2ec4b6, #cbf3f0);
+    padding: 10px 3px;
+    border-radius: 16px;
+    flex: 1 1 250px;
+    min-width: 150px;
+    color: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    font-size: 18px;
+    margin: 0;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.25);
+}
+
+.contact-btn {
+    display: inline-block;
+    padding: 14px 32px;
+    background: linear-gradient(135deg, #ff6f3c, #ff9f1c);
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
